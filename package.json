@@ -27,7 +27,7 @@
     "@langchain/tavily": "^1.0.1",
     "@mariozechner/pi-tui": "^0.52.9",
     "@mozilla/readability": "^0.6.0",
-    "@whiskeysockets/baileys": "7.0.0-rc.9",
+    "@whiskeysockets/baileys": "7.0.0-rc12",
     "better-sqlite3": "^12.6.2",
     "diff": "^8.0.3",
     "dotenv": "^17.2.3",
